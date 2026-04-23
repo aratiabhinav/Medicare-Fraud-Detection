@@ -1,0 +1,19 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { LockKeyhole, Mail } from "lucide-react";
+import AppShell from "@/components/layout/AppShell";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+const LoginPage = () => {
+    const [email, setEmail] = useState("");
+    const [password, setPassword] = useState("");
+    return (_jsx(AppShell, { children: _jsx("section", { className: "container py-10 md:py-16", children: _jsxs("div", { className: "mx-auto grid max-w-5xl gap-6 lg:grid-cols-[1.05fr_0.95fr]", children: [_jsxs("div", { className: "section-shell flex flex-col justify-between p-6 md:p-8", children: [_jsxs("div", { children: [_jsx("p", { className: "text-sm font-semibold uppercase tracking-[0.14em] text-primary", children: "Secure access" }), _jsx("h1", { className: "mt-4 text-4xl font-extrabold tracking-tight md:text-5xl", children: "Sign in to the fraud monitoring workspace" }), _jsx("p", { className: "mt-4 max-w-xl text-sm leading-7 text-muted-foreground md:text-base", children: "Access uploads, review model outputs, and manage Medicare claim investigations from one protected dashboard." })] }), _jsx("div", { className: "mt-8 grid gap-4 sm:grid-cols-3", children: [
+                                    ["Protected upload flow", "Upload new CSV batches into the review pipeline."],
+                                    ["Live model review", "Inspect updated metrics, fraud scores, and alerts."],
+                                    ["Analyst-friendly handoff", "Keep the review pattern consistent for your team."],
+                                ].map(([title, body]) => (_jsxs("div", { className: "rounded-lg border border-border/60 bg-surface/40 p-4", children: [_jsx("p", { className: "font-semibold text-foreground", children: title }), _jsx("p", { className: "mt-2 text-sm leading-6 text-muted-foreground", children: body })] }, title))) })] }), _jsxs(Card, { className: "section-shell border-border/70 bg-surface/50 shadow-none", children: [_jsxs(CardHeader, { children: [_jsx(CardTitle, { className: "text-2xl", children: "Login" }), _jsx(CardDescription, { children: "Cloud auth will be connected once the backend enable step completes." })] }), _jsxs(CardContent, { className: "space-y-5", children: [_jsxs("div", { className: "space-y-2", children: [_jsx(Label, { htmlFor: "email", children: "Email" }), _jsxs("div", { className: "relative", children: [_jsx(Mail, { className: "pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" }), _jsx(Input, { id: "email", type: "email", value: email, onChange: (e) => setEmail(e.target.value), className: "pl-10", placeholder: "analyst@hospital.org" })] })] }), _jsxs("div", { className: "space-y-2", children: [_jsx(Label, { htmlFor: "password", children: "Password" }), _jsxs("div", { className: "relative", children: [_jsx(LockKeyhole, { className: "pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" }), _jsx(Input, { id: "password", type: "password", value: password, onChange: (e) => setPassword(e.target.value), className: "pl-10", placeholder: "Enter your password" })] })] }), _jsx(Button, { variant: "hero", size: "lg", className: "w-full", type: "button", children: "Sign in" }), _jsxs("div", { className: "rounded-lg border border-border/60 bg-surface/35 p-4 text-sm text-muted-foreground", children: ["Need access? Contact your administrator or continue to the ", _jsx(Link, { to: "/upload", className: "font-semibold text-primary", children: "upload workspace" }), " to review the sample dataset pattern."] })] })] })] }) }) }));
+};
+export default LoginPage;

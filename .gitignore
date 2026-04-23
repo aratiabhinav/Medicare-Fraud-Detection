@@ -1,0 +1,19 @@
+# Node
+client/node_modules/
+client/dist/
+client/.env.local
+
+# Python
+server/__pycache__/
+server/*.pyc
+server/.venv/
+server/venv/
+
+# Models (large binary files — store in Git LFS or cloud storage)
+server/models/*.pt
+server/models/*.joblib
+server/models/*.json
+
+# OS
+.DS_Store
+Thumbs.db
